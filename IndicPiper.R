@@ -10,7 +10,7 @@
 
 
 #### countHabitats ####
-countHabitats <- function(meta = "Sandpiper_Metadata_Filt_n26084.txt") {
+countHabitats <- function(meta = "Sandpiper_Metadata_Filt_n426084.txt") {
   logtime("Starting countHabitats()")
   
   # Load libraries
